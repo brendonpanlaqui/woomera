@@ -1,4 +1,4 @@
-# Woomera — AI-Powered Flood Risk Monitoring Dashboard
+# Woomera — Real-Time Flood & Weather Risk Dashboard
 
 **Woomera** is a real-time flood risk monitoring and early-warning web dashboard built during the **48-Hour Cloudstaff AI Hackathon** in Pampanga.
 
